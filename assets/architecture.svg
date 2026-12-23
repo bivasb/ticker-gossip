@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title desc">
+<title id="title">Two services. One briefing.</title><desc id="desc">Streamlit invokes Watchlist. Watchlist fetches quotes and delegates company news to News Analyst over A2A.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8" fill="#94a3b8"/></marker></defs>
+<rect width="960" height="620" rx="20" fill="#101827"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<text x="480" y="47" font-size="28" fill="#ffffff" font-weight="bold">Two services. One briefing.</text>
+<rect x="260" y="85" width="440" height="83" rx="12" fill="#5865F2"/><text x="480.0" y="122.5" font-size="21" fill="#ffffff" font-weight="bold">Streamlit front end</text><text x="480.0" y="149.5" font-size="15" fill="#e2e8f0">Ticker input, progress, source links</text>
+<path d="M480 168 V198 H240 V231" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<text x="378" y="196" font-size="14" fill="#cbd5e1">A2A request</text>
+<rect x="50" y="240" width="360" height="132" rx="12" fill="#1e40af"/><text x="230.0" y="302.0" font-size="21" fill="#ffffff" font-weight="bold">Watchlist Agent</text><text x="230.0" y="329.0" font-size="15" fill="#e2e8f0">LangGraph + GPT-5 nano summary</text>
+<text x="230" y="349" font-size="14" fill="#cbd5e1">Port 9000 · at most one model call</text>
+<rect x="550" y="240" width="360" height="132" rx="12" fill="#5865F2"/><text x="730.0" y="302.0" font-size="21" fill="#ffffff" font-weight="bold">News Analyst Agent</text><text x="730.0" y="329.0" font-size="15" fill="#e2e8f0">LangGraph + GPT-5 nano labels</text>
+<text x="730" y="349" font-size="14" fill="#cbd5e1">Port 9001 · at most one model call</text>
+<path d="M410 283 H540" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<text x="480" y="265" font-size="14" fill="#cbd5e1">Delegate</text>
+<path d="M550 331 H420" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<text x="480" y="357" font-size="14" fill="#cbd5e1">Artifact</text>
+<text x="480" y="311" font-size="18" fill="#ffffff" font-weight="bold">A2A</text>
+<path d="M230 372 V430" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M730 372 V430" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="50" y="440" width="360" height="85" rx="12" fill="#334155"/><text x="230.0" y="478.5" font-size="21" fill="#ffffff" font-weight="bold">Quote API</text><text x="230.0" y="505.5" font-size="15" fill="#e2e8f0">Finnhub · price, change, timestamp</text>
+<rect x="550" y="440" width="360" height="85" rx="12" fill="#334155"/><text x="730.0" y="478.5" font-size="21" fill="#ffffff" font-weight="bold">Company-news API</text><text x="730.0" y="505.5" font-size="15" fill="#e2e8f0">Finnhub · headlines and source URLs</text>
+<text x="480" y="568" font-size="17" fill="#cbd5e1">Each service owns its workflow. A2A carries requests, progress, and results.</text>
+<text x="480" y="596" font-size="15" fill="#cbd5e1">Live: up to two model calls total. Demo: fictional evidence and deterministic labels.</text>
+</g></svg>

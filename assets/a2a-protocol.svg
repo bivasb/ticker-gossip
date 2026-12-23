@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="690" viewBox="0 0 960 690" role="img" aria-labelledby="title desc">
+<title id="title">What crosses the A2A boundary</title><desc id="desc">A JSON-RPC request over HTTP initiates an SSE response carrying task state, artifacts, and completion.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8" fill="#94a3b8"/></marker></defs>
+<rect width="960" height="690" rx="20" fill="#101827"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<text x="480" y="47" font-size="28" fill="#ffffff" font-weight="bold">What crosses the A2A boundary</text>
+<rect x="58" y="85" width="340" height="78" rx="12" fill="#1e40af"/><text x="228.0" y="120.0" font-size="21" fill="#ffffff" font-weight="bold">Watchlist client</text><text x="228.0" y="147.0" font-size="15" fill="#e2e8f0">Calls a remote capability</text>
+<rect x="562" y="85" width="340" height="78" rx="12" fill="#5865F2"/><text x="732.0" y="120.0" font-size="21" fill="#ffffff" font-weight="bold">News A2A endpoint</text><text x="732.0" y="147.0" font-size="15" fill="#e2e8f0">Owns the remote task</text>
+<path d="M228 164 V598 M732 164 V598" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M228 203 H732" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="278" y="180" width="404" height="43" rx="10" fill="#334155"/>
+<text x="480" y="207" font-size="15" fill="#ffffff" font-weight="bold">GET /.well-known/agent-card.json</text>
+<path d="M732 269 H228" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="278" y="246" width="404" height="43" rx="10" fill="#334155"/>
+<text x="480" y="273" font-size="15" fill="#ffffff" font-weight="bold">Agent Card: skills and capabilities</text>
+<path d="M228 335 H732" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="278" y="312" width="404" height="43" rx="10" fill="#92400e"/>
+<text x="480" y="339" font-size="15" fill="#ffffff" font-weight="bold">POST message/stream + ticker data</text>
+<path d="M732 401 H228" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="278" y="378" width="404" height="43" rx="10" fill="#1e40af"/>
+<text x="480" y="405" font-size="15" fill="#ffffff" font-weight="bold">SSE: task ID and working updates</text>
+<path d="M732 467 H228" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="278" y="444" width="404" height="43" rx="10" fill="#5865F2"/>
+<text x="480" y="471" font-size="15" fill="#ffffff" font-weight="bold">SSE: classified-news JSON artifact</text>
+<path d="M732 533 H228" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="278" y="510" width="404" height="43" rx="10" fill="#166534"/>
+<text x="480" y="537" font-size="15" fill="#ffffff" font-weight="bold">SSE: completed status</text>
+<text x="480" y="612" font-size="16" fill="#cbd5e1">HTTP transports the data. JSON-RPC names the operation. SSE frames the updates.</text>
+<text x="480" y="642" font-size="16" fill="#cbd5e1">A2A defines the task and artifact contract. LangGraph executes the work.</text>
+<text x="480" y="672" font-size="14" fill="#cbd5e1">Protocol 0.3 JSON-RPC binding · local loopback in this teaching version</text>
+</g></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="760" viewBox="0 0 960 760" role="img" aria-labelledby="title desc">
+<title id="title">From watchlist to briefing</title><desc id="desc">Six explicit stages from a submitted watchlist to a validated briefing artifact.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8" fill="#94a3b8"/></marker></defs>
+<rect width="960" height="760" rx="20" fill="#101827"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<text x="480" y="47" font-size="28" fill="#ffffff" font-weight="bold">From watchlist to briefing</text>
+<rect x="180" y="82" width="600" height="76" rx="12" fill="#5865F2"/><text x="480.0" y="116.0" font-size="21" fill="#ffffff" font-weight="bold">1  Submit a watchlist</text><text x="480.0" y="143.0" font-size="15" fill="#e2e8f0">Streamlit validates up to five ticker symbols</text>
+<path d="M480 158 V176" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="180" y="182" width="600" height="76" rx="12" fill="#1e40af"/><text x="480.0" y="216.0" font-size="21" fill="#ffffff" font-weight="bold">2  Fetch quotes</text><text x="480.0" y="243.0" font-size="15" fill="#e2e8f0">Watchlist gets prices and timestamps</text>
+<path d="M480 258 V276" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="180" y="282" width="600" height="76" rx="12" fill="#92400e"/><text x="480.0" y="316.0" font-size="21" fill="#ffffff" font-weight="bold">3  Delegate over A2A</text><text x="480.0" y="343.0" font-size="15" fill="#e2e8f0">Discover News Analyst and start a remote task</text>
+<path d="M480 358 V376" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="180" y="382" width="600" height="76" rx="12" fill="#5865F2"/><text x="480.0" y="416.0" font-size="21" fill="#ffffff" font-weight="bold">4  Classify the news</text><text x="480.0" y="443.0" font-size="15" fill="#e2e8f0">News Analyst retrieves and labels source evidence</text>
+<path d="M480 458 V476" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="180" y="482" width="600" height="76" rx="12" fill="#1e40af"/><text x="480.0" y="516.0" font-size="21" fill="#ffffff" font-weight="bold">5  Compose the brief</text><text x="480.0" y="543.0" font-size="15" fill="#e2e8f0">Watchlist combines quotes and classified news</text>
+<path d="M480 558 V576" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="180" y="582" width="600" height="76" rx="12" fill="#166534"/><text x="480.0" y="616.0" font-size="21" fill="#ffffff" font-weight="bold">6  Deliver a JSON artifact</text><text x="480.0" y="643.0" font-size="15" fill="#e2e8f0">Show the brief, sources, progress, and usage</text>
+<text x="480" y="715" font-size="17" fill="#cbd5e1">Fixed graph stages keep the work bounded and the handoff visible.</text>
+<text x="480" y="742" font-size="15" fill="#cbd5e1">No broker integration. News labels describe the supplied evidence.</text>
+</g></svg>
