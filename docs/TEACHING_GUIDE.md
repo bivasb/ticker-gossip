@@ -604,8 +604,11 @@ completion without using external networks. This verifies the service contract;
 it does not replace a manual browser run or a live-provider smoke test.
 
 Read `VALIDATION.md` for which checks were actually executed when this project
-was delivered. Missing dependencies cause graph/protocol test modules to skip.
-Do not interpret skipped modules as successful integration tests.
+was delivered. The initial authoring workspace could not install dependencies;
+GitHub Actions later installed them and passed all 19 tests, including graph
+and A2A integration tests, with no skips. Missing dependencies still cause those
+modules to skip in an incomplete local environment. Do not interpret skipped
+modules as successful integration tests.
 
 ## 14. Prepare the AgentCore phase
 

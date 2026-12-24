@@ -2,6 +2,27 @@
 
 Checked December 23, 2026, in the local authoring workspace.
 
+## GitHub validation
+
+[GitHub Actions run 2](https://github.com/bivasb/ticker-gossip/actions/runs/51505225408)
+installed the full project on Python 3.11 and completed successfully:
+
+- Ruff: all checks passed.
+- Pytest: **19 passed**, with no skipped tests.
+- The two-service integration exercised the actual A2A SDK, Agent Card discovery,
+  streamed progress, JSON artifacts, and task completion through ASGI transports.
+- Invalid request handling also passed after normalizing SDK protocol exceptions
+  at the client boundary.
+- The architecture, briefing workflow, and protocol diagrams were visually checked
+  in their published GitHub previews.
+
+The run used a2a-sdk 0.3.26, LangGraph 1.3.6, Streamlit 1.69.0, and OpenAI SDK
+2.54.0. Three warnings concern the deliberately retained A2A 0.3 compatibility
+client. No paid APIs were called by the automated tests. Standalone Streamlit
+browser use, live provider requests, and AWS deployment remain unverified.
+
+## Initial local checks
+
 | Check | Result |
 | --- | --- |
 | Python syntax compilation for app, launcher, package, and tests | Passed |
@@ -21,11 +42,11 @@ provider errors, model request cost controls, token accounting, and rejection
 of incomplete model responses. They do not establish that the unexecuted
 LangGraph/A2A/Streamlit stack works end to end.
 
-The two skipped modules contain four integration/graph tests. After installation
-in a network-enabled environment, run `uv run pytest -q` and confirm those
-modules no longer skip. Then launch `uv run python run_local.py`, submit a demo
-brief in the browser, and perform a live smoke test after entering keys locally.
+The two locally skipped modules contain four integration/graph tests. They
+subsequently ran and passed on GitHub, as recorded above. For a local smoke test,
+launch `uv run python run_local.py`, submit a demo brief in the browser, and
+perform a live request after entering keys locally.
 
-The package has been authored against official LangGraph, OpenAI, Finnhub, and
-A2A documentation, but its complete dependency combination remains unverified.
-No lockfile was generated because dependency resolution did not complete.
+No lockfile was generated in the local workspace because dependency resolution
+did not complete there. The tested dependency combination above records the
+successful GitHub environment, while the project currently retains version ranges.

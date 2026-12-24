@@ -126,8 +126,11 @@ retries. A failed or disconnected request may still incur provider charges.
 ## Delivery validation
 
 See [VALIDATION.md](VALIDATION.md) for checks actually run in the authoring environment.
-The initial build encountered blocked DNS access to PyPI. Full integration and
-browser verification must be completed in an environment that can install the dependencies.
+The initial local build encountered blocked DNS access to PyPI. GitHub Actions
+subsequently installed the complete dependencies, passed lint, and passed all
+**19 tests**, including the two-service A2A integration. The colored diagrams
+were also visually checked on GitHub. Streamlit browser operation and live
+provider calls remain separate smoke-test steps.
 
 ## Next: AgentCore
 
