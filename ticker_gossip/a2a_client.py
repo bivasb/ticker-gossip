@@ -4,6 +4,7 @@ from uuid import uuid4
 
 import httpx
 from a2a.client import A2ACardResolver, A2AClient
+from a2a.client.errors import A2AClientJSONRPCError
 from a2a.types import (
     DataPart,
     Message,
@@ -34,11 +35,16 @@ async def stream_task(url: str, payload: dict):
                 parts=[Part(root=DataPart(data=payload))],
             )),
         )
-        async for response in client.send_message_streaming(request):
-            root = response.root
-            if hasattr(root, "error"):
-                raise ValueError(f"A2A request failed with code {root.error.code}.")
-            yield root.result.model_dump(mode="json", by_alias=True, exclude_none=True)
+        try:
+            async for response in client.send_message_streaming(request):
+                root = response.root
+                if hasattr(root, "error"):
+                    raise ValueError(f"A2A request failed with code {root.error.code}.")
+                yield root.result.model_dump(mode="json", by_alias=True, exclude_none=True)
+        except A2AClientJSONRPCError:
+            # SDK 0.3 can raise before yielding an error envelope. Keep the same
+            # safe application error for both paths; never render raw SDK details.
+            raise ValueError("A2A request failed: the remote endpoint rejected the message.") from None
 
 
 def artifact_data(event: dict):
